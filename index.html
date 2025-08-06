@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المتحف المصري الكبير | Grand Egyptian Museum</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <div class="logo">المتحف المصري الكبير</div>
+        <ul class="links" id="links">
+          <li><a href="#home">الرئيسية | Home</a></li>
+          <li><a href="#about">عن المتحف | About</a></li>
+          <li><a href="#gallery">معرض | Gallery</a></li>
+          <li><a href="#visit">زيارة | Visit</a></li>
+          <li><a href="#contact">اتصل بنا | Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="content" id="home">
+        <h1>
+          اكتشف أعظم كنوز الفراعنة<br />Discover Pharaohs' Greatest Treasures
+        </h1>
+        <p>
+          انضم إلينا في افتتاح المتحف المصري الكبير<br />Join us at the Grand
+          Egyptian Museum Opening
+        </p>
+        <a href="#visit" class="cta-button">انضم الان | Join now</a>
+      </div>
+    </header>
+    <section class="about" id="about">
+      <div class="container">
+        <h2>عن المتحف | About</h2>
+        <img
+          src="img/97077059_3068911796487783_4196097307759869952_n.jpg"
+          alt="المتحف"
+        />
+        <p>
+          المتحف المصري هو أحد أكبر وأشهر المتاحف العالمية،<br />
+          يقع في قلب العاصمة المصرية «القاهرة» بالجهة الشمالية لميدان التحرير.
+          <br />
+          يعود تاريخ إنشائه إلى عام 1835
+        </p>
+        <a href="about.html" class="button">معرفة المزيد عن المتحف </a>
+      </div>
+    </section>
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <h2>معرض الصور | Gallery</h2>
+        <div class="photo">
+          <div class="images">
+            <img src="img/120px-Khufu_CEM.jpg" alt="خوفو" />
+            <p>خوفو</p>
+          </div>
+          <div class="images">
+            <img src="img/Khafre_statue.jpg" alt="خفرع" />
+            <p>خفرع</p>
+          </div>
+          <div class="images">
+            <img src="img/Menkaura_Bust_Closeup.jpg" alt="منقرع" />
+            <p>منقرع</p>
+          </div>
+          <div class="images">
+            <img src="img/120px-Seated_scribe.jpg" alt="الكاتب المصري" />
+            <p>الكاتب المصري</p>
+          </div>
+          <div class="images">
+            <img src="img/حور_محب00_(2).jpg" alt="حورمحب" />
+            <p>حورمحب</p>
+          </div>
+          <div class="images">
+            <img
+              src="img/Merenptah_Israel_Stele_Cairo.jpg"
+              alt="لوحة مرنبتاح"
+            />
+            <p>لوحة مرنبتاح</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="visit" id="visit">
+      <div class="container">
+        <h2>زيارة المتحف | Visit</h2>
+        <p>
+          🕒 المواعيد : 9 ص - 9 م | Daily: 9AM - 9PM<br />
+          💵 الأسعار: للمصريين الكبار 30 جنيه للطلاب 10 جنيه - للأجانب الكبار
+          550 جنيه للطلاب 550 جنيه<br />
+          📍 الموقع: بجوار أهرامات الجيزة | Near Giza Pyramids
+        </p>
+        <a class="cta-button" href="#">احجز تذكرتك | Book Ticket</a>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>اتصل بنا | Contact Us</h2>
+        <form class="contact-form">
+          <input type="text" placeholder="الاسم | Name" required />
+          <input
+            type="email"
+            placeholder="البريد الإلكتروني | Email"
+            required
+          />
+          <textarea
+            placeholder="رسالتك | Your Message"
+            rows="5"
+            required
+          ></textarea>
+          <button type="submit">إرسال | Send</button>
+        </form>
+      </div>
+    </section>
+    <footer class="foot">
+      <div class="cont">
+        <p>
+          © 2025 ebrahim mohamed elghazaly | Grand Egyptian Museum - جميع الحقوق
+          محفوظة
+        </p>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   <script>
+  const toggle = document.querySelector('.toggle');
+  const links = document.querySelector('.links');
+
+  toggle.addEventListener('click', () => {
+    links.classList.toggle('active');
+  });
+</script>
+
+  </body>
+</html>
